@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- This sets up the homepage. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAY SURF</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- This is the website header. -->
+    <header>
+        <h1>BAY SURF</h1>
+        <p>Find the best conditions around the Bay.</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="spots.html">Surf Spots</a>
+        </nav>
+    </header>
+
+    <!-- This is the main public surf spot menu. -->
+    <main>
+        <h2>Choose a Surf Spot</h2>
+        <p>Tap a spot to go straight to its forecast.</p>
+
+        <!-- These are the clickable public surf spots. -->
+        <div class="spot-grid">
+
+            <a class="spot-card" href="forecast.html?spot=Ocean%20Beach%20North">
+                <h3>Ocean Beach North</h3>
+                <p>View Forecast</p>
+            </a>
+
+            <a class="spot-card" href="forecast.html?spot=Ocean%20Beach%20Central">
+                <h3>Ocean Beach Central</h3>
+                <p>View Forecast</p>
+            </a>
+
+            <a class="spot-card" href="forecast.html?spot=Ocean%20Beach%20South">
+                <h3>Ocean Beach South</h3>
+                <p>View Forecast</p>
+            </a>
+
+            <a class="spot-card" href="forecast.html?spot=Fort%20Point">
+                <h3>Fort Point</h3>
+                <p>View Forecast</p>
+            </a>
+
+            <a class="spot-card" href="forecast.html?spot=Cronkhite%20%2F%20Rodeo%20Beach">
+                <h3>Cronkhite / Rodeo Beach</h3>
+                <p>View Forecast</p>
+            </a>
+
+            <a class="spot-card" href="forecast.html?spot=Muir%20Beach">
+                <h3>Muir Beach</h3>
+                <p>View Forecast</p>
+            </a>
+
+            <a class="spot-card" href="forecast.html?spot=Bolinas">
+                <h3>Bolinas</h3>
+                <p>View Forecast</p>
+            </a>
+
+            <a class="spot-card" href="forecast.html?spot=North%20Point%20Reyes%20Beach">
+                <h3>North Point Reyes Beach</h3>
+                <p>View Forecast</p>
+            </a>
+
+        </div>
+
+        <!-- This is the separate search box for secret spots. -->
+        <section class="secret-search">
+            <h2>Secret Spots Only</h2>
+            <p>Enter the name of a secret spot to view its forecast.</p>
+
+            <input
+                type="text"
+                id="secretSpotSearch"
+                placeholder="Enter a secret spot name"
+            >
+
+            <button onclick="searchSecretSpot()">Search</button>
+
+            <!-- This is where secret spot search messages appear. -->
+            <p id="secretSearchMessage"></p>
+        </section>
+
+    </main>
+
+    <!-- This is the bottom of the homepage. -->
+    <footer>
+        <p>BAY SURF</p>
+    </footer>
+
+    <!-- This connects the homepage to the JavaScript file. -->
+    <script src="script.js"></script>
+
+</body>
+</html>

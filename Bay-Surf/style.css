@@ -1,0 +1,143 @@
+/* This sets the basic style for the whole website. */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f5f5;
+    color: #222222;
+}
+
+/* This styles the top of the website. */
+header {
+    background-color: #183b4e;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+/* This styles the website title. */
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+/* This styles the navigation links. */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* This sets the main page width and spacing. */
+main {
+    padding: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* This styles the main headings. */
+h2 {
+    color: #183b4e;
+}
+
+/* This puts the surf spot boxes into two columns. */
+.spot-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* This styles each clickable surf spot box. */
+.spot-card {
+    display: block;
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    color: #222222;
+    text-decoration: none;
+}
+
+/* This changes the box when someone moves their mouse over it. */
+.spot-card:hover {
+    background-color: #e3eeee;
+}
+
+/* This styles the text inside each spot box. */
+.spot-card h3 {
+    margin-top: 0;
+    color: #183b4e;
+}
+
+.spot-card p {
+    margin-bottom: 0;
+}
+
+/* This styles the secret spot search section. */
+.secret-search {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+/* This styles the search box. */
+input {
+    padding: 11px;
+    width: 250px;
+    border: 1px solid #888888;
+    border-radius: 0;
+    font-size: 15px;
+}
+
+/* This styles the buttons. */
+button {
+    padding: 11px 18px;
+    background-color: #183b4e;
+    color: white;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* This styles the forecast result area. */
+#forecastResult {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* This styles the condition rating area. */
+#conditionRating {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* This styles the bottom of the website. */
+footer {
+    background-color: #183b4e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* This adjusts the website for phones. */
+@media (max-width: 600px) {
+    .spot-grid {
+        grid-template-columns: 1fr;
+    }
+
+    input {
+        width: 90%;
+        margin-bottom: 10px;
+    }
+}

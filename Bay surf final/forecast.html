@@ -1,0 +1,53 @@
+
+<!DOCTYPE html> 
+<html lang="en"> 
+<head>
+    
+    
+
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>BAY SURF Forecast</title> 
+    <link rel="stylesheet" href="style.css"> 
+    <script src="script.js" defer></script>
+
+</head> 
+<body> 
+    <header> 
+        <h1>BAY SURF</h1> 
+        <nav> 
+            <a href="index.html">Home</a> 
+            <a href="spots.html">Surf Spots</a> 
+            <a href="forecast.html">Forecast</a> 
+        </nav> 
+    </header> 
+
+
+
+    <main> 
+        <h2>Live Surf Conditions</h2>
+        <p>Choose a spot to see its latest available conditions.</p> 
+        <select id="spotChoice"> 
+
+
+           <option value="Ocean Beach North">Ocean Beach North</option>
+<option value="Ocean Beach Central">Ocean Beach Central</option>
+<option value="Ocean Beach South">Ocean Beach South</option>
+<option value="Bolinas">Bolinas</option>
+<option value="Fort Point">Fort Point</option>
+<option value="Cronkhite">Cronkhite</option>
+<option value="Muir Beach">Muir Beach</option>
+<option value="North Point Reyes Beach">North Point Reyes Beach</option>
+
+
+        </select> 
+        <section id="forecastResult" aria-live="polite"> <!-- Creates the box that JavaScript fills with conditions -->
+            Loading conditions... 
+        </section> 
+        <p class="source">Forecast information from Open-Meteo.</p> 
+    </main> 
+    <footer> 
+        <p>BAY SURF</p> 
+    </footer> 
+</body> 
+</html> 
